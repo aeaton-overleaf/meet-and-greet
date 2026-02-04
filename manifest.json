@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Meet And Greet",
+  "version": "1.0.0",
+  "description": "Says hello via TTS when new participants join Google Meet.",
+  "host_permissions": ["https://meet.google.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
